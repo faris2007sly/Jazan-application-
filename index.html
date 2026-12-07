@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jazan University - Applied College</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background-color: #f4f4f4; }
+    .container { width: 95%; max-width: 1000px; margin: 15px auto; border: 2px solid #555; }
+
+    /* Header */
+    header { display: flex; background-color: #fff; border-bottom: 2px solid #555; }
+    .logo-box { width: 25%; padding: 15px; text-align: center; border-right: 1px solid #ccc; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+    .logo-box h2 { color: #8b6f2e; font-size: 18px; }
+    .logo-box p { color: #2e6b3e; font-size: 12px; font-weight: bold; margin-top: 5px; }
+
+    .banner-box { width: 75%; display: flex; flex-direction: column; justify-content: space-between; background: linear-gradient(to right, #e6eef8, #cfe0f5); }
+    .top-bar { background-color: #ffeb3b; padding: 5px 15px; text-align: right; border-bottom: 1px solid #999; }
+    .top-bar a { text-decoration: none; color: #000; font-weight: bold; font-size: 13px; padding: 3px 10px; background: #fff; border: 1px solid #666; border-radius: 3px; }
+    .banner-title { text-align: center; padding: 25px 10px; color: #1a3a6c; }
+    .nav-bar { background-color: #ffeb3b; padding: 6px 15px; text-align: right; border-top: 1px solid #999; }
+    .nav-bar a { text-decoration: none; color: #000; font-weight: bold; margin-left: 20px; font-size: 13px; }
+
+    /* Main Layout */
+    .main-wrapper { display: flex; min-height: 350px; }
+    .sidebar { width: 25%; background-color: #30d5c8; padding: 15px; border-right: 2px solid #555; text-align: center; }
+    .sidebar h3 { font-size: 16px; color: #000; }
+
+    .content { width: 75%; background-color: #c71585; display: flex; flex-direction: column; }
+    .sub-nav { background-color: #1e3f66; padding: 8px 15px; }
+    .sub-nav span { color: #fff; font-weight: bold; margin-right: 25px; font-size: 14px; cursor: pointer; }
+    .content-body { padding: 20px; color: #fff; flex-grow: 1; }
+
+    /* Footer */
+    footer { background-color: #ffeb3b; padding: 8px 15px; font-size: 12px; font-weight: bold; border-top: 2px solid #555; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="logo-box">
+      <h2>جامعة جازان</h2>
+      <p>JAZAN UNIVERSITY</p>
+    </div>
+    <div class="banner-box">
+      <div class="top-bar">
+        <a href="#login">Login</a>
+      </div>
+      <div class="banner-title">
+        <h3>Applied College - Computer Science</h3>
+      </div>
+      <div class="nav-bar">
+        <a href="#home">Home</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="main-wrapper">
+    <aside class="sidebar">
+      <h3>About</h3>
+    </aside>
+    <main class="content">
+      <div class="sub-nav">
+        <span>Programs </span>
+        <span>Faculty </span>
+      </div>
+      <div class="content-body"></div>
+    </main>
+  </div>
+
+  <footer>
+    &copy; 2023 Designed by Applied College, Jazan University
+  </footer>
+</div>
+
+</body>
+</html
